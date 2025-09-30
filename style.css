@@ -1,0 +1,118 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff); /* gradient background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  padding: 20px; /* thodi jaga picture ke liye */
+  background: url(https://i.pinimg.com/736x/57/a6/85/57a6851d05c788b60a45992426d5519c.jpg);
+  background-size: cover;
+}
+
+.container {
+  width: 420px;
+  background: rgba(170, 167, 238, 0.95); /* halki transparency */
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  backdrop-filter: blur(5px);
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+input:focus {
+  border-color: #66a6ff;
+  box-shadow: 0 0 8px rgba(102,166,255,0.3);
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  background: #4caf50;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+#deleteAllBtn {
+  background: #e53935;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #ffffff;
+  margin: 8px 0;
+  padding: 12px;
+  border: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+  transition: 0.2s;
+}
+
+li:hover {
+  background: #f1f9ff;
+  transform: scale(1.01);
+}
+
+li span {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+}
+
+li button {
+  margin-left: 5px;
+  padding: 7px 12px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+li button:nth-child(2) {
+  background: #2196f3; /* Edit */
+}
+
+li button.delete {
+  background: #e53935; /* Delete */
+}
+
+.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
